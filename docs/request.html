@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Service | Lakeview Home Services, Denver</title>
+  <meta name="description" content="Request a home repair from Lakeview Home Services, or call (303) 555-0199.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Lakeview <span>Home Services</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="request.html" aria-current="page">Request Service</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-outline header-phone" href="tel:+13035550199" aria-label="Call us at (303) 555-0199">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          (303) 555-0199
+        </a>
+        <a class="btn btn-primary" href="request.html" aria-current="page">Request service</a>
+      </div>
+    </div>
+  </header>
+
+    <main id="main">
+    <section class="page-title">
+      <div class="container">
+        <h1>Request service</h1>
+        <p>Tell us what needs fixing. When you press "Send request," your email app will open with your request filled in. Check it, then press send.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <div>
+          <div class="form-summary" id="form-summary" tabindex="-1" hidden>
+            <h2>Please fix these to send your request:</h2>
+            <ul id="form-summary-list"></ul>
+          </div>
+
+          <form id="request-form" action="mailto:requests@example.com" method="post" enctype="text/plain" novalidate>
+            <p class="required-note">Fields marked "required" must be filled in.</p>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your name <span class="hint">(required)</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+                <p class="error-text" id="name-error"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number <span class="hint">(required)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error">
+                <p class="error-text" id="phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address <span class="hint">(optional)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+              <p class="error-text" id="email-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="address">Street address <span class="hint">(required)</span></label>
+              <input id="address" name="address" type="text" autocomplete="street-address" required aria-describedby="address-hint address-error">
+              <p class="hint" id="address-hint">Include your city and ZIP code.</p>
+              <p class="error-text" id="address-error"></p>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="service">Type of service <span class="hint">(required)</span></label>
+                <select id="service" name="service" required aria-describedby="service-error">
+                  <option value="">Choose a service</option>
+                  <option value="plumbing">Plumbing</option>
+                  <option value="electrical">Electrical</option>
+                  <option value="heating-cooling">Heating and Cooling</option>
+                  <option value="appliance-repair">Appliance Repair</option>
+                  <option value="handyman">Handyman</option>
+                </select>
+                <p class="error-text" id="service-error"></p>
+              </div>
+              <div class="field">
+                <label for="date">Preferred date <span class="hint">(optional)</span></label>
+                <input id="date" name="date" type="date" aria-describedby="date-error">
+                <p class="error-text" id="date-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="details">What's the problem? <span class="hint">(required)</span></label>
+              <textarea id="details" name="details" required aria-describedby="details-hint details-error"></textarea>
+              <p class="hint" id="details-hint">For example: "The kitchen sink is leaking under the cabinet."</p>
+              <p class="error-text" id="details-error"></p>
+            </div>
+
+            <button class="btn btn-primary btn-large" type="submit">Send request</button>
+
+            <div class="form-status" id="form-status" role="status"></div>
+          </form>
+        </div>
+
+        <aside class="card contact-box" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Prefer to call?</h2>
+          <p class="big"><a href="tel:+13035550199">(303) 555-0199</a></p>
+          <p>If your email app doesn't open, call us or email <a href="mailto:requests@example.com">requests@example.com</a>.</p>
+        </aside>
+      </div>
+    </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Lakeview Home Services</h2>
+          <p>Home repair for homeowners in the Denver, Colorado area.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+13035550199">(303) 555-0199</a></li>
+            <li><a href="mailto:requests@example.com">requests@example.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="request.html">Request Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Lakeview Home Services. Serving the Denver, Colorado area.</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/request.js"></script>
+</body>
+</html>
