@@ -5,7 +5,7 @@
   var prices = document.querySelectorAll('.price[data-monthly]');
   var status = document.getElementById('price-status');
 
-  function show(period) {
+  function show(period, announce) {
     prices.forEach(function (price) {
       var amount = price.querySelector('.amount');
       var per = price.querySelector('.per');
@@ -20,7 +20,7 @@
         if (note) note.textContent = note.dataset.monthlyNote;
       }
     });
-    if (status) {
+    if (status && announce) {
       status.textContent = period === 'annual'
         ? 'Showing yearly prices.'
         : 'Showing monthly prices.';
@@ -29,11 +29,11 @@
 
   radios.forEach(function (radio) {
     radio.addEventListener('change', function () {
-      if (radio.checked) show(radio.value);
+      if (radio.checked) show(radio.value, true);
     });
   });
 
   // Keep the prices in step if the browser restored the Annual choice.
   var checked = document.querySelector('input[name="billing"]:checked');
-  if (checked) show(checked.value);
+  if (checked) show(checked.value, false);
 })();
