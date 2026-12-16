@@ -1,57 +1,157 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lakeview Home Services | Denver, Colorado</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      color: #1f2a37;
-      background: #f4f7fa;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    main {
-      background: #fff;
-      max-width: 560px;
-      width: 100%;
-      padding: 48px 40px;
-      border-radius: 12px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-      text-align: center;
-    }
-    h1 { font-size: 2rem; color: #1e4d6b; margin-bottom: 8px; }
-    .location { color: #5b6b7a; font-size: 0.95rem; margin-bottom: 24px; }
-    .welcome { font-size: 1.15rem; line-height: 1.5; margin-bottom: 28px; }
-    .phone { font-size: 1.1rem; margin-bottom: 32px; }
-    .phone a { color: #1e4d6b; font-weight: 600; text-decoration: none; }
-    .phone a:hover { text-decoration: underline; }
-    button {
-      background: #2a7a5c;
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      padding: 14px 32px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    button:hover { background: #22644b; }
-    button:focus-visible { outline: 3px solid #9fd3bf; outline-offset: 2px; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lakeview Home Services | Home Repair in Denver, Colorado</title>
+  <meta name="description" content="Lakeview Home Services fixes plumbing, electrical, heating and cooling, appliances and more for homeowners in the Denver area. Call (303) 555-0199.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <main>
-    <h1>Lakeview Home Services</h1>
-    <p class="location">Home repair in Denver, Colorado</p>
-    <p class="welcome">Welcome! We're here to keep your Denver home in great shape, one repair at a time.</p>
-    <p class="phone">Call us: <a href="tel:+13035550199">(303) 555-0199</a></p>
-    <button type="button">Request service</button>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Lakeview <span>Home Services</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="request.html">Request Service</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-outline header-phone" href="tel:+13035550199" aria-label="Call us at (303) 555-0199">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          (303) 555-0199
+        </a>
+        <a class="btn btn-primary" href="request.html">Request service</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="container">
+        <h1>Home repairs done right, for Denver homeowners</h1>
+        <p>Lakeview Home Services fixes leaks, wiring, heating and cooling, appliances and all the small jobs on your list. Tell us what's wrong and we'll get back to you.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-large" href="request.html">Request service</a>
+          <a class="btn btn-outline btn-large" href="tel:+13035550199">Call (303) 555-0199</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <h2 id="services-heading">What we fix</h2>
+        <p class="section-intro">Five kinds of home repair, all from one team. Pick a service to learn more.</p>
+        <div class="grid grid-5">
+          <a class="card service-card" href="services.html#plumbing">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span>
+            <h3>Plumbing</h3>
+            <p>Leaks, clogs, toilets, faucets and water heaters.</p>
+            <p class="more">Learn more <span aria-hidden="true">&rarr;</span></p>
+          </a>
+          <a class="card service-card" href="services.html#electrical">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h3>Electrical</h3>
+            <p>Outlets, switches, lights, ceiling fans and breakers.</p>
+            <p class="more">Learn more <span aria-hidden="true">&rarr;</span></p>
+          </a>
+          <a class="card service-card" href="services.html#heating-cooling">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5l-14.2 11"/></svg></span>
+            <h3>Heating and Cooling</h3>
+            <p>Furnaces, air conditioners, thermostats and tune-ups.</p>
+            <p class="more">Learn more <span aria-hidden="true">&rarr;</span></p>
+          </a>
+          <a class="card service-card" href="services.html#appliance-repair">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 9h14M9 5.5h1M9 13v3"/></svg></span>
+            <h3>Appliance Repair</h3>
+            <p>Washers, dryers, dishwashers, ovens and refrigerators.</p>
+            <p class="more">Learn more <span aria-hidden="true">&rarr;</span></p>
+          </a>
+          <a class="card service-card" href="services.html#handyman">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-3 3-2.3-2.3a4 4 0 0 0-5-5L3 18.4 5.6 21l8.7-8.7"/></svg></span>
+            <h3>Handyman</h3>
+            <p>Drywall, doors, shelves, caulking and small fixes.</p>
+            <p class="more">Learn more <span aria-hidden="true">&rarr;</span></p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="plans-heading">
+      <div class="container">
+        <h2 id="plans-heading">Home Care Plans</h2>
+        <p class="section-intro">Keep your home in good shape with a plan that fits. Plans start at $19 a month, or save with a yearly plan.</p>
+        <a class="btn btn-outline" href="pricing.html">See plans and prices</a>
+      </div>
+    </section>
+
+    <section class="section reasons" aria-labelledby="why-heading">
+      <div class="container">
+        <h2 id="why-heading">Why homeowners choose Lakeview</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Clear prices</h3>
+            <p>Our plan prices are on our website, so you know what you'll pay before you sign up.</p>
+          </div>
+          <div class="card">
+            <h3>Easy to reach</h3>
+            <p>Call us, or send a request online in a few minutes. Your request goes straight to our team.</p>
+          </div>
+          <div class="card">
+            <h3>Local to Denver</h3>
+            <p>We're a Denver home repair company, working in homes across the Denver area.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Something need fixing?</h2>
+        <p>Tell us about the problem and we'll get back to you.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-large" href="request.html">Request service</a>
+          <a class="btn btn-outline btn-large" href="tel:+13035550199">Call (303) 555-0199</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Lakeview Home Services</h2>
+          <p>Home repair for homeowners in the Denver, Colorado area.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+13035550199">(303) 555-0199</a></li>
+            <li><a href="mailto:requests@example.com">requests@example.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="request.html">Request Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Lakeview Home Services. Serving the Denver, Colorado area.</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
 </body>
 </html>
